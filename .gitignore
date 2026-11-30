@@ -2,3 +2,4 @@ images/screenshots/
 *.bkp
 images/architecture/*.drawio
 !images/architecture/*.drawio.png
+images/portfolio/*.drawio
